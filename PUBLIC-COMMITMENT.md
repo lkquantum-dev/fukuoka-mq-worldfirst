@@ -11,6 +11,7 @@
 | **Challenge SHA-256** | `bd3731a17f967faae98de6fe3d45243ded40de611ec4e8c31a075ceb6b10ac8e` |
 | **Participant** | Rui Liu |
 | **Affiliation** | Beijing Langkong Quantum Technology Co., Ltd. |
+| **Tool** | **LKQ PQC Hunter** (`pqc-hunter`, `hpc/mq-gf31`) |
 | **Completion Time (UTC)** | `2026-12-16T16:42Z` (verified `2026-12-16T17:06Z`) |
 | **Independent Residual Check** | `0 / 80` nonzero equations (`STATUS : PASS`) |
 | **Salted Solution Commitment (SHA-256)** | `833e41a44478b5503ef83d87ca3f85c6a80fcadad8af766085d43b8c50ae1b02` |
